@@ -1,1 +1,23 @@
-node_modules
+# Node modules
+/node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploads / generated files
+/uploads/
+
+# Logs
+*.log
+
+# Env files
+.env
+
+# Editor settings
+.vscode/
+.idea/
